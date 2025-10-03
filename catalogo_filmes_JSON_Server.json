@@ -1,0 +1,686 @@
+{
+  "filmes": [
+    {
+      "Nome": "Cidade de Deus",
+      "Diretor": "Fernando Meirelles",
+      "Avaliação": 9.0,
+      "Data_de_lancamento_no_BR": "30/08/2002",
+      "Duracao": [
+        2,
+        10
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Central do Brasil",
+      "Diretor": "Walter Salles",
+      "Avaliação": 8.5,
+      "Data_de_lancamento_no_BR": "03/04/1998",
+      "Duracao": [
+        1,
+        53
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Tropa de Elite",
+      "Diretor": "José Padilha",
+      "Avaliação": 8.1,
+      "Data_de_lancamento_no_BR": "05/10/2007",
+      "Duracao": [
+        1,
+        55
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Carandiru",
+      "Diretor": "Hector Babenco",
+      "Avaliação": 7.6,
+      "Data_de_lancamento_no_BR": "11/04/2003",
+      "Duracao": [
+        2,
+        26
+      ],
+      "Disponivel_em_streaming": false,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "O Auto da Compadecida",
+      "Diretor": "Guel Arraes",
+      "Avaliação": 9.2,
+      "Data_de_lancamento_no_BR": "10/09/2000",
+      "Duracao": [
+        1,
+        44
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Bacurau",
+      "Diretor": "Kleber Mendonça Filho",
+      "Avaliação": 8.0,
+      "Data_de_lancamento_no_BR": "29/08/2019",
+      "Duracao": [
+        2,
+        11
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Que Horas Ela Volta?",
+      "Diretor": "Anna Muylaert",
+      "Avaliação": 7.8,
+      "Data_de_lancamento_no_BR": "27/08/2015",
+      "Duracao": [
+        1,
+        52
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Aquarius",
+      "Diretor": "Kleber Mendonça Filho",
+      "Avaliação": 7.6,
+      "Data_de_lancamento_no_BR": "01/09/2016",
+      "Duracao": [
+        2,
+        25
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Hoje Eu Quero Voltar Sozinho",
+      "Diretor": "Daniel Ribeiro",
+      "Avaliação": 8.0,
+      "Data_de_lancamento_no_BR": "10/04/2014",
+      "Duracao": [
+        1,
+        36
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "O Som ao Redor",
+      "Diretor": "Kleber Mendonça Filho",
+      "Avaliação": 7.3,
+      "Data_de_lancamento_no_BR": "04/01/2013",
+      "Duracao": [
+        2,
+        11
+      ],
+      "Disponivel_em_streaming": false,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Pixote",
+      "Diretor": "Hector Babenco",
+      "Avaliação": 8.0,
+      "Data_de_lancamento_no_BR": "09/10/1981",
+      "Duracao": [
+        1,
+        30
+      ],
+      "Disponivel_em_streaming": false,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Bye Bye Brasil",
+      "Diretor": "Carlos Diegues",
+      "Avaliação": 7.5,
+      "Data_de_lancamento_no_BR": "29/03/1980",
+      "Duracao": [
+        1,
+        50
+      ],
+      "Disponivel_em_streaming": false,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "O Pagador de Promessas",
+      "Diretor": "Anselmo Duarte",
+      "Avaliação": 8.0,
+      "Data_de_lancamento_no_BR": "09/03/1962",
+      "Duracao": [
+        1,
+        55
+      ],
+      "Disponivel_em_streaming": false,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Bicho de Sete Cabeças",
+      "Diretor": "Laís Bodanzky",
+      "Avaliação": 8.1,
+      "Data_de_lancamento_no_BR": "22/08/2001",
+      "Duracao": [
+        1,
+        45
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Estômago",
+      "Diretor": "Marcos Jorge",
+      "Avaliação": 7.6,
+      "Data_de_lancamento_no_BR": "14/09/2007",
+      "Duracao": [
+        1,
+        55
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Linha de Passe",
+      "Diretor": "Walter Salles e Daniela Thomas",
+      "Avaliação": 7.4,
+      "Data_de_lancamento_no_BR": "11/09/2008",
+      "Duracao": [
+        1,
+        51
+      ],
+      "Disponivel_em_streaming": false,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "3%",
+      "Diretor": "Pedro Aguilera",
+      "Avaliação": 7.5,
+      "Data_de_lancamento_no_BR": "25/11/2016",
+      "Duracao": [
+        0,
+        50
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "serie"
+      }
+    },
+    {
+      "Nome": "Sintonia",
+      "Diretor": "KondZilla",
+      "Avaliação": 7.3,
+      "Data_de_lancamento_no_BR": "09/08/2019",
+      "Duracao": [
+        0,
+        45
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "serie"
+      }
+    },
+    {
+      "Nome": "Aruanas",
+      "Diretor": "Estela Renner",
+      "Avaliação": 7.7,
+      "Data_de_lancamento_no_BR": "02/07/2019",
+      "Duracao": [
+        0,
+        50
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "serie"
+      }
+    },
+    {
+      "Nome": "O Mecanismo",
+      "Diretor": "José Padilha",
+      "Avaliação": 7.0,
+      "Data_de_lancamento_no_BR": "23/03/2018",
+      "Duracao": [
+        0,
+        55
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "real",
+        "tipo": "serie"
+      }
+    },
+    {
+      "Nome": "Céu de Sertão",
+      "Diretor": "Luciana Pires",
+      "Avaliação": 7.9,
+      "Data_de_lancamento_no_BR": "14/05/2021",
+      "Duracao": [
+        1,
+        48
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "inventado",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Maré Vermelha",
+      "Diretor": "Joana Costa",
+      "Avaliação": 7.5,
+      "Data_de_lancamento_no_BR": "11/11/2020",
+      "Duracao": [
+        1,
+        57
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "inventado",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Aurora da Amazônia",
+      "Diretor": "Patrícia Mendes",
+      "Avaliação": 8.4,
+      "Data_de_lancamento_no_BR": "05/06/2019",
+      "Duracao": [
+        1,
+        59
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "inventado",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Sombras do Planalto",
+      "Diretor": "Henrique Duarte",
+      "Avaliação": 8.0,
+      "Data_de_lancamento_no_BR": "09/09/2017",
+      "Duracao": [
+        2,
+        10
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "inventado",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "O Último Carnaval",
+      "Diretor": "Marcos Albuquerque",
+      "Avaliação": 8.2,
+      "Data_de_lancamento_no_BR": "20/02/2018",
+      "Duracao": [
+        2,
+        5
+      ],
+      "Disponivel_em_streaming": false,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "inventado",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Noite de São João",
+      "Diretor": "Ana Ribeiro",
+      "Avaliação": 7.2,
+      "Data_de_lancamento_no_BR": "24/06/2016",
+      "Duracao": [
+        1,
+        40
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "inventado",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Vila do Luar",
+      "Diretor": "Cecília Moraes",
+      "Avaliação": 7.1,
+      "Data_de_lancamento_no_BR": "10/09/2020",
+      "Duracao": [
+        0,
+        42
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "inventado",
+        "tipo": "serie"
+      }
+    },
+    {
+      "Nome": "Fala, Favela",
+      "Diretor": "Rodrigo Silva",
+      "Avaliação": 7.6,
+      "Data_de_lancamento_no_BR": "05/03/2019",
+      "Duracao": [
+        0,
+        48
+      ],
+      "Disponivel_em_streaming": false,
+      "_meta": {
+        "origem": "Brasil",
+        "realidade": "inventado",
+        "tipo": "serie"
+      }
+    },
+    {
+      "Nome": "Das Leben der Anderen",
+      "Diretor": "Florian Henckel von Donnersmarck",
+      "Avaliação": 8.4,
+      "Data_de_lancamento_no_BR": "09/11/2006",
+      "Duracao": [
+        2,
+        17
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Parasita",
+      "Diretor": "Bong Joon-ho",
+      "Avaliação": 8.6,
+      "Data_de_lancamento_no_BR": "07/11/2019",
+      "Duracao": [
+        2,
+        12
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Pulp Fiction",
+      "Diretor": "Quentin Tarantino",
+      "Avaliação": 8.9,
+      "Data_de_lancamento_no_BR": "14/10/1994",
+      "Duracao": [
+        2,
+        34
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Inception",
+      "Diretor": "Christopher Nolan",
+      "Avaliação": 8.8,
+      "Data_de_lancamento_no_BR": "06/08/2010",
+      "Duracao": [
+        2,
+        28
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "The Godfather",
+      "Diretor": "Francis Ford Coppola",
+      "Avaliação": 9.2,
+      "Data_de_lancamento_no_BR": "07/07/1972",
+      "Duracao": [
+        2,
+        55
+      ],
+      "Disponivel_em_streaming": false,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "The Shawshank Redemption",
+      "Diretor": "Frank Darabont",
+      "Avaliação": 9.3,
+      "Data_de_lancamento_no_BR": "14/10/1994",
+      "Duracao": [
+        2,
+        22
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "real",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Breaking Bad",
+      "Diretor": "Vince Gilligan",
+      "Avaliação": 9.5,
+      "Data_de_lancamento_no_BR": "20/01/2008",
+      "Duracao": [
+        0,
+        47
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "real",
+        "tipo": "serie"
+      }
+    },
+    {
+      "Nome": "The Last Symphony",
+      "Diretor": "Eleanor McGregor",
+      "Avaliação": 7.8,
+      "Data_de_lancamento_no_BR": "10/10/2020",
+      "Duracao": [
+        2,
+        2
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "inventado",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Frozen Shadows",
+      "Diretor": "Alexei Morozov",
+      "Avaliação": 7.4,
+      "Data_de_lancamento_no_BR": "21/01/2018",
+      "Duracao": [
+        1,
+        52
+      ],
+      "Disponivel_em_streaming": false,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "inventado",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Echoes of Tomorrow",
+      "Diretor": "Harold Kim",
+      "Avaliação": 8.1,
+      "Data_de_lancamento_no_BR": "19/09/2022",
+      "Duracao": [
+        2,
+        7
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "inventado",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Midnight Sun",
+      "Diretor": "Claire Fontaine",
+      "Avaliação": 7.6,
+      "Data_de_lancamento_no_BR": "14/07/2017",
+      "Duracao": [
+        1,
+        54
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "inventado",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Horizons",
+      "Diretor": "Takeshi Nakamura",
+      "Avaliação": 8.0,
+      "Data_de_lancamento_no_BR": "30/03/2021",
+      "Duracao": [
+        2,
+        15
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "inventado",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Shores of Oblivion",
+      "Diretor": "Mark Davenport",
+      "Avaliação": 7.3,
+      "Data_de_lancamento_no_BR": "02/05/2015",
+      "Duracao": [
+        1,
+        49
+      ],
+      "Disponivel_em_streaming": false,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "inventado",
+        "tipo": "filme"
+      }
+    },
+    {
+      "Nome": "Nordic Lines",
+      "Diretor": "Eva Lindström",
+      "Avaliação": 7.0,
+      "Data_de_lancamento_no_BR": "12/02/2019",
+      "Duracao": [
+        0,
+        52
+      ],
+      "Disponivel_em_streaming": true,
+      "_meta": {
+        "origem": "Nao-Brasil",
+        "realidade": "inventado",
+        "tipo": "serie"
+      }
+    },
+    {
+      "Nome": "Teste no Jupyter",
+      "Diretor": "Eu Mesmo",
+      "Avaliação": 7.0
+    },
+    {
+      "Nome": "Teste no Jupyter",
+      "Diretor": "Eu Mesmo",
+      "Avaliação": 7.0
+    }
+  ]
+}
